@@ -1,2 +1,1 @@
-HOPEHANDS
-A non-profit website 
+HOPEHANDS : A non-profit website
